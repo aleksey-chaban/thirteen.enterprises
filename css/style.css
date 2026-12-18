@@ -34,6 +34,7 @@ main {
     grid-column: 3 / -3;
     gap: 3rem;
     align-self: start;
+    align-items: start;
 }
 
 table {
