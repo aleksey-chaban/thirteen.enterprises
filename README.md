@@ -31,4 +31,4 @@ Check the directory, links, navigation and layout on desktop and mobile. Keep th
 
 ## License
 
-All rights reserved unless otherwise specified. See the existing [LICENSE](LICENSE).
+Implementation code: [Apache License 2.0](LICENSE). Original authored content is all rights reserved to the extent of rights held; third-party material retains its own terms. See [license scope](LICENSE-SCOPE.md) and [attribution notices](NOTICE) for the exact distinction.
