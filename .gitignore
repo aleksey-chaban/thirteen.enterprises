@@ -14,3 +14,7 @@ Desktop.ini
 
 # Temporary and generated files
 *.log
+
+# Static publish output
+/dist/
+__pycache__/
