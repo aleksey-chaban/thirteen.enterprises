@@ -17,24 +17,28 @@
 
         <!-- Schema.org Protocol -->
         <script type="application/ld+json">
-            {
-                "@context": "https://schema.org",
-                "@type": "WebPage",
-                "name": "Thirteen Enterprises",
-                "author": {
-                    "@type": "Person",
-                    "name": "Aleksey Chaban",
-                    "url": "https://aleksey.chaban.us/"
-                },
-                "description": "A directory of independent projects by select individuals.",
-                "url": "https://thirteen.enterprises/",
-                "image": {
-                    "@type": "ImageObject",
-                    "url": "https://thirteen.enterprises/img/Share.jpg",
-                    "caption": "Thirteen Enterprises’ red slash on white."
-                }
-            }
-        </script>
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Thirteen Enterprises",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aleksey.chaban.us/#person",
+    "name": "Aleksey Chaban",
+    "url": "https://aleksey.chaban.us/"
+  },
+  "description": "A directory of independent projects by select individuals.",
+  "url": "https://thirteen.enterprises/",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://thirteen.enterprises/img/Share.jpg",
+    "caption": "Thirteen Enterprises’ red slash on white.",
+    "width": 1200,
+    "height": 630
+  },
+  "@id": "https://thirteen.enterprises/#page"
+}
+</script>
 
         <!-- Open Graph Protocol -->
         <meta property="og:locale" content="en_US">
@@ -42,6 +46,7 @@
         <meta property="og:title" content="Thirteen Enterprises">
         <meta property="og:type" content="website">
         <meta property="og:image" content="https://thirteen.enterprises/img/Share.jpg">
+        <meta property="og:image:type" content="image/jpeg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta property="og:image:alt" content="Thirteen Enterprises’ red slash on white.">
@@ -57,7 +62,8 @@
 
         <!-- Dublin Core Protocol -->
         <meta name="DC.title" content="Thirteen Enterprises">
-        <meta name="DC.creator" content="Aleksey">
+        <meta name="DC.creator" content="Aleksey Chaban">
+        <link rel="author" href="https://aleksey.chaban.us/">
         <meta name="DC.description" content="A directory of independent projects by select individuals.">
         <meta name="DC.language" content="en">
 
@@ -87,7 +93,7 @@
                 <tbody>
                     <tr>
                         <td>
-                            <a href="https://aleksey.chaban.us">Aleksey Chaban</a>
+                            <a href="https://aleksey.chaban.us/">Aleksey Chaban</a>
                         </td>
                     </tr>
                     <tr>
