@@ -57,6 +57,16 @@ class AnalyticsTests(unittest.TestCase):
         for name in PUBLIC_FILES:
             self.assertEqual((self.output / name).read_bytes(), (ROOT / name).read_bytes())
 
+    def test_custom_404_is_published(self):
+        build(self.output, DUMMY, require_analytics=True)
+        html = (self.output / "404.html").read_text(encoding="utf-8")
+        self.assertIn("<h1>404 · Page not found</h1>", html)
+        self.assertIn('<a href="/">Return to Thirteen Enterprises</a>', html)
+        self.assertIn('<meta name="robots" content="noindex">', html)
+        self.assertEqual(Page(html).headings, 1)
+        self.assertEqual(Page(html).canonicals, [])
+        self.assertEqual(Page(html).beacons, [])
+
     def test_unconfigured_preview_omits_beacon(self):
         build(self.output, "")
         page = Page((self.output / "index.html").read_text(encoding="utf-8"))

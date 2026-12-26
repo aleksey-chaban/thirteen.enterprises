@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = "        <!-- CLOUDFLARE_WEB_ANALYTICS -->"
 PUBLIC_FILES = (
-    "CNAME", "robots.txt", "sitemap.xml", "css/style.css",
+    "CNAME", "robots.txt", "sitemap.xml", "404.html", "css/style.css",
     "img/Logo.ico", "img/Logo.jpg", "img/Logo.svg", "img/Share.jpg",
     "LICENSE", "LICENSE-SCOPE.md", "NOTICE",
 )
